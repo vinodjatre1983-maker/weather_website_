@@ -1,2 +1,13 @@
-# weather_website_
-this is a weather website repository . made by using data fetching  from Openweather website if you find any mistakes in please commit .
+# weather_website
+<br> 
+this is an advance weather website. an project that uses live time weather data 
+<br>
+<hr>
+also contain advance features like :
+<br> 
+(i) weather informatio using map
+<br>
+(ii) live time weather information
+<br> 
+(iii) easy excess and lot more 
+
