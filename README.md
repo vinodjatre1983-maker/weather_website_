@@ -5,7 +5,7 @@ this is an advance weather website. an project that uses live time weather data
 <hr>
 also contain advance features like :
 <br> 
-(i) weather informatio using map
+(i) weather information using map
 <br>
 (ii) live time weather information
 <br> 
